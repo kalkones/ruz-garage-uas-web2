@@ -5,7 +5,7 @@
 <div class="d-flex justify-content-between align-items-center mb-4">
     <div>
         <h4 class="fw-bold mb-0">Kendaraan {{ auth()->user()->name }}</h4>
-        <p class="text-muted">Pantau status servis dan riwayat peRuz Garage an di sini.</p>
+        <p class="text-muted">Pantau status servis dan riwayat Perawatan di sini.</p>
     </div>
     <a href="{{ route('vehicles.create') }}" class="btn btn-dark"><i class="bi bi-plus-lg"></i> Tambah Kendaraan</a>
 </div>

@@ -12,7 +12,7 @@
 </div>
 
 <div class="card p-3 mb-4">
-    <h5 class="fw-bold mb-3">Status PeRuz Garage an</h5>
+    <h5 class="fw-bold mb-3">Status Perawatan</h5>
     <div class="table-responsive">
         <table class="table align-middle">
             <thead>

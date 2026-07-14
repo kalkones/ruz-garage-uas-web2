@@ -8,7 +8,7 @@
             <div class="text-center mb-4">
                 <i class="bi bi-tools" style="font-size: 2.5rem; color:#1f2937;"></i>
                 <h3 class="mt-2 fw-bold">Ruz Garage </h3>
-                <p class="text-muted">Pengingat &amp; Logbook PeRuz Garage an Kendaraan</p>
+                <p class="text-muted">Pengingat &amp; Logbook Perawatan Kendaraan</p>
             </div>
 
             @if ($errors->any())
